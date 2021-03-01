@@ -12,3 +12,5 @@ Some scrapes from trading Data
 
 
 Overview on properties
+
+https://dashboard.realt.ch/portfolio
